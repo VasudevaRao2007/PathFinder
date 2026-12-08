@@ -1,0 +1,13 @@
+# Environment & build artifacts
+.env
+*.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/database/*.db
+backend/database/*.db-wal
+backend/database/*.db-shm
+backend/knowledge_base/faiss_index/
+frontend/node_modules/
+frontend/dist/
